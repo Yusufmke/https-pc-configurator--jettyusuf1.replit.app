@@ -1,2 +1,1 @@
-# https-pc-configurator--jettyusuf1.replit.app
-PC
+https-pc-configurator--jettyusuf1.replit.app
